@@ -20,7 +20,7 @@ I enjoy working on **ML, DL, AI Agents, Systems and research**, and I like going
 **What I work on**:
 
 - Machine Learning & Deep Learning
-- Mathematics
+- Maths (calculus, probability, etc)
 - Compilers & ML Systems
 - Research & Technical Experiments
 
