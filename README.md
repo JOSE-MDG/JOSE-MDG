@@ -66,6 +66,7 @@ I enjoy working on **ML, DL, AI Agents, Systems and research**, and I like going
   <img src="https://cdn.simpleicons.org/pytorch" alt="PyTorch" title="PyTorch" width="40" height="40">&nbsp;
   <img src="https://github.com/jax-ml.png?size=80" alt="JAX" title="JAX" width="40" height="40">&nbsp;
   <img src="https://cdn.simpleicons.org/mlflow" alt="MLflow" title="MLflow" width="40" height="40">&nbsp;
+  <img src="https://cdn.simpleicons.org/weightsandbiases" alt="Wandb" title="Wandb" width="40" height="40">&nbsp;
   <img src="https://cdn.simpleicons.org/numpy/4DABCF" alt="NumPy" title="NumPy" width="40" height="40">&nbsp;
   <img src="https://cdn.simpleicons.org/scipy" alt="SciPy" title="SciPy" width="40" height="40">&nbsp;
   <img src="https://cdn.simpleicons.org/pandas/808080" alt="Pandas" title="Pandas" width="40" height="40">&nbsp;
